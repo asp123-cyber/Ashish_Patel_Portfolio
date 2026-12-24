@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="read">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#06080c">
+  <title>Ashish Patel — The Observer · M.Sc. Physics · IIT Indore</title>
+  <meta name="description" content="I study physics through experiments and computation. My current focus is quantum information. Explore my work in cosmology and lead-free ceramics, and try a qubit measurement experiment.">
+  <meta property="og:title" content="Ashish Patel — The Observer · M.Sc. Physics · IIT Indore">
+  <meta property="og:description" content="I study physics through experiments and computation. My current focus is quantum information. Explore my work in cosmology and lead-free ceramics, and try a qubit measurement experiment.">
+  <meta property="og:image" content="./social.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./aperture.svg">
+  <link rel="preload" href="./fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./portrait.webp" as="image">
+  <script type="module" crossorigin src="./assets/index-BYPp7ip6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DbnPu32n.css">
+</head>
+<body>
+  <div id="set" aria-hidden="true">
+ <div id="sky"></div><div id="light"></div><div id="rim"><div id="drum"></div></div>
+ <img id="still" src="./portrait.webp" fetchpriority="high" alt="">
+ <canvas id="world"></canvas><div id="shade"></div><div id="glint"></div>
+ </div>
+ <header>
+ <a class="brand" href="#portrait"><img src="./aperture.svg" alt="">The Observer</a>
+ <nav aria-label="Chapters"><a href="#research">Research</a><a href="#quantum">Quantum demo</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <div class="utilities"><button id="reading" class="js"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 6C9 4 6 4 2 4.5V19q6-1.5 10 1 4-2.5 10-1V4.5Q15 3 12 6v14"/></svg><span>Read</span></button>
+ <button class="play pill js"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 3.5v17l14-8.5z"/></svg>Play film</button><button class="circle" id="open-menu" aria-label="Menu" title="Menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M3 8h18M3 16h18"/></svg></button></div>
+ </header>
+ <main><section class="shot active" id="portrait">
+ <div class="copy">
+ <div class="eyebrow">M.Sc. Physics · IIT Indore</div>
+ <h1>Ashish Patel</h1>
+ <p>I study physics through experiments and computation. My current focus is quantum information.</p>
+ <div class="actions"><a href="#research" class="pill primary">Explore research <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v17m7-7-7 7-7-7"/></svg></a><a href="./Ashish-Patel-CV.pdf" download class="pill cv">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a></div>
+ </div>
+ <img src="./portrait.webp" alt="Rendered portrait of Ashish Patel" class="read-photo">
+ </section>
+ <section class="shot" id="research">
+ <div class="copy">
+ <div class="eyebrow">Computational cosmology</div>
+ <h2>How fast is the universe expanding?</h2><div class="byline"><b>Summer Research Intern · Summer 2025</b>DS Kothari Centre, Miranda House, University of Delhi</div><p>I investigated the Hubble tension using Type Ia supernova redshifts. I built Python workflows to simulate observations and estimate model parameters.</p>
+ <div class="sci-controls sci-cosmos">
+    <div class="sci-header"><span>Illustrative low-redshift model</span><span>z = 0.01</span></div>
+    <div class="sci-data">
+      <label for="sci-h0">H₀ <output for="sci-h0" id="sci-h0-val">70</output> km/s/Mpc</label>
+      <div>d ≈ <output for="sci-h0" id="sci-distance">42.83</output> Mpc</div>
+    </div>
+    <div class="sci-range"><span>60</span><input type="range" id="sci-h0" min="60" max="80" value="70" step=".5" aria-label="Hubble constant in kilometers per second per megaparsec"><span>80</span></div>
+    <div class="sci-explain">At fixed redshift, a higher H₀ puts the same recession speed at a shorter distance.</div>
+  </div><button data-notes="cosmology-notes" class="line"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 6C9 4 6 4 2 4.5V19q6-1.5 10 1 4-2.5 10-1V4.5Q15 3 12 6v14"/></svg> Open research notes<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+ </div>
+ <div class="visual"><div class="sci-field sci-cosmos"><svg class="sci-viz" viewBox="0 0 500 500" role="img" aria-label="Illustrative redshift versus distance plot. Dots are synthetic. The bright point at redshift 0.01 moves with Hubble constant.">
+    <g class="sci-static" opacity="0" id="sci-fallback-sky">
+      <circle cx="120.17" cy="113.29" r="1.10"/><circle cx="37.52" cy="293.23" r="2.09"/><circle cx="42.57" cy="294.26" r="0.61"/><circle cx="106.87" cy="322.96" r="0.94"/><circle cx="179.65" cy="145.60" r="1.44"/><circle cx="320.90" cy="160.90" r="1.36"/><circle cx="334.22" cy="163.70" r="0.65"/><circle cx="366.41" cy="316.88" r="0.47"/><circle cx="151.90" cy="51.40" r="1.55"/><circle cx="25.03" cy="148.21" r="2.25"/><circle cx="403.37" cy="298.68" r="2.33"/><circle cx="23.58" cy="148.55" r="1.95"/><circle cx="15.93" cy="87.88" r="2.12"/><circle cx="88.29" cy="115.93" r="2.14"/><circle cx="375.40" cy="384.56" r="1.85"/><circle cx="77.32" cy="189.46" r="1.59"/><circle cx="285.39" cy="169.21" r="0.91"/><circle cx="308.73" cy="186.74" r="0.49"/><circle cx="379.48" cy="56.32" r="0.47"/><circle cx="346.05" cy="164.24" r="1.57"/><circle cx="139.82" cy="407.87" r="0.69"/><circle cx="82.20" cy="16.52" r="1.43"/><circle cx="139.06" cy="132.82" r="1.86"/><circle cx="255.91" cy="83.01" r="1.48"/><circle cx="97.52" cy="253.58" r="1.17"/><circle cx="74.59" cy="27.92" r="1.80"/><circle cx="490.71" cy="10.99" r="0.91"/><circle cx="184.06" cy="326.80" r="1.08"/><circle cx="159.52" cy="399.95" r="1.50"/><circle cx="351.53" cy="346.09" r="0.47"/><circle cx="323.20" cy="156.50" r="0.73"/><circle cx="193.15" cy="367.29" r="1.37"/><circle cx="479.52" cy="252.15" r="2.22"/><circle cx="114.10" cy="248.91" r="1.31"/><circle cx="54.38" cy="280.24" r="1.06"/><circle cx="117.88" cy="214.37" r="1.73"/><circle cx="239.30" cy="250.80" r="2.21"/><circle cx="313.89" cy="226.61" r="0.60"/><circle cx="387.67" cy="292.37" r="1.87"/><circle cx="89.46" cy="177.74" r="1.12"/><circle cx="34.45" cy="0.27" r="0.52"/><circle cx="45.93" cy="238.01" r="2.24"/><circle cx="215.62" cy="158.03" r="2.25"/><circle cx="209.04" cy="370.94" r="1.92"/><circle cx="200.05" cy="61.66" r="1.70"/><circle cx="242.87" cy="153.34" r="0.69"/><circle cx="162.61" cy="211.49" r="1.40"/><circle cx="206.05" cy="259.12" r="1.60"/><circle cx="130.90" cy="203.57" r="1.39"/><circle cx="318.85" cy="275.94" r="1.82"/><circle cx="383.86" cy="308.07" r="0.91"/><circle cx="42.26" cy="294.01" r="1.65"/><circle cx="276.16" cy="126.14" r="1.79"/><circle cx="36.58" cy="347.61" r="0.68"/><circle cx="363.05" cy="395.30" r="2.02"/><circle cx="47.61" cy="402.19" r="2.10"/><circle cx="112.94" cy="166.14" r="0.96"/><circle cx="495.91" cy="55.15" r="1.41"/><circle cx="75.61" cy="267.80" r="2.18"/><circle cx="298.75" cy="35.35" r="1.98"/><circle cx="28.60" cy="3.82" r="2.39"/><circle cx="267.51" cy="57.70" r="1.23"/><circle cx="9.88" cy="62.44" r="1.51"/><circle cx="76.12" cy="83.52" r="0.95"/><circle cx="166.39" cy="54.33" r="1.75"/><circle cx="319.90" cy="197.35" r="0.75"/><circle cx="163.49" cy="283.00" r="2.36"/><circle cx="360.66" cy="84.89" r="1.71"/><circle cx="414.22" cy="79.26" r="0.44"/><circle cx="13.53" cy="267.92" r="1.55"/>
+    </g>
+    <path id="sci-fallback-chain" class="sci-static" opacity="0" fill="none" stroke="#bcf6ff" stroke-width="4" stroke-linecap="round"/>
+    <g id="sci-chart">
+      <text x="78" y="39" style="text-anchor:start">Redshift z</text>
+      <text x="477" y="39" style="text-anchor:end" opacity=".78">Synthetic points</text>
+      <path class="sci-grid" d="M78 340h399"/><text x="62" y="345" style="text-anchor:end">0.005</text><path class="sci-grid" d="M78 272.5h399"/><path class="sci-grid" d="M78 205h399"/><text x="62" y="210" style="text-anchor:end">0.010</text><path class="sci-grid" d="M78 137.49999999999997h399"/><path class="sci-grid" d="M78 70.00000000000006h399"/><text x="62" y="75.00000000000006" style="text-anchor:end">0.015</text>
+      <path class="sci-grid" d="M135 70v270"/><text x="135" y="368">30</text><path class="sci-grid" d="M249 70v270"/><text x="249" y="368">40</text><path class="sci-grid" d="M363 70v270"/><text x="363" y="368">50</text><path class="sci-grid" d="M477 70v270"/><text x="477" y="368">60</text>
+      <path d="M78 70v270h399" stroke="#bdd2da" fill="none"/>
+      <text x="278" y="401">Distance (Mpc)</text>
+      <path id="sci-line" d="M78.00 317.39 L477.00 96.74" stroke="#a0dfff" stroke-width="2" fill="none"/>
+      <path id="sci-guide" d="M78 205H281.2334316V340" fill="none" stroke="#ffdaaa" stroke-dasharray="6 4"/>
+      <g class="sci-static" fill="#c2eeff"><circle cx="91.34" cy="298.69" r="2.2"/><circle cx="101.47" cy="316.75" r="2.2"/><circle cx="110.31" cy="293.02" r="2.2"/><circle cx="116.46" cy="303.19" r="2.2"/><circle cx="122.84" cy="285.59" r="2.2"/><circle cx="133.00" cy="293.08" r="2.2"/><circle cx="141.79" cy="276.21" r="2.2"/><circle cx="148.60" cy="272.18" r="2.2"/><circle cx="150.94" cy="293.58" r="2.2"/><circle cx="161.42" cy="276.68" r="2.2"/><circle cx="172.02" cy="277.50" r="2.2"/><circle cx="179.68" cy="254.06" r="2.2"/><circle cx="181.52" cy="243.61" r="2.2"/><circle cx="189.35" cy="264.96" r="2.2"/><circle cx="200.79" cy="242.90" r="2.2"/><circle cx="204.01" cy="254.41" r="2.2"/><circle cx="216.63" cy="238.85" r="2.2"/><circle cx="224.87" cy="246.49" r="2.2"/><circle cx="227.84" cy="218.28" r="2.2"/><circle cx="239.79" cy="228.99" r="2.2"/><circle cx="247.14" cy="223.15" r="2.2"/><circle cx="252.64" cy="224.78" r="2.2"/><circle cx="256.73" cy="213.93" r="2.2"/><circle cx="263.87" cy="200.41" r="2.2"/><circle cx="276.20" cy="203.67" r="2.2"/><circle cx="281.64" cy="207.34" r="2.2"/><circle cx="288.83" cy="187.93" r="2.2"/><circle cx="298.69" cy="193.07" r="2.2"/><circle cx="303.94" cy="184.44" r="2.2"/><circle cx="316.12" cy="173.13" r="2.2"/><circle cx="318.05" cy="202.22" r="2.2"/><circle cx="324.41" cy="183.55" r="2.2"/><circle cx="334.08" cy="167.56" r="2.2"/><circle cx="340.45" cy="180.03" r="2.2"/><circle cx="354.34" cy="161.57" r="2.2"/><circle cx="358.31" cy="149.60" r="2.2"/><circle cx="367.15" cy="160.16" r="2.2"/><circle cx="372.77" cy="159.26" r="2.2"/><circle cx="384.22" cy="163.80" r="2.2"/><circle cx="385.54" cy="165.48" r="2.2"/><circle cx="399.36" cy="134.96" r="2.2"/><circle cx="401.65" cy="143.31" r="2.2"/><circle cx="413.82" cy="131.34" r="2.2"/><circle cx="419.05" cy="122.72" r="2.2"/><circle cx="425.70" cy="133.42" r="2.2"/><circle cx="430.99" cy="136.95" r="2.2"/><circle cx="438.32" cy="112.40" r="2.2"/><circle cx="452.38" cy="113.71" r="2.2"/><circle cx="455.24" cy="114.89" r="2.2"/><circle cx="466.50" cy="97.49" r="2.2"/></g>
+    </g>
+    <g id="sci-star" transform="translate(281.2334316 205)">
+      <circle r="11" stroke="#f1c490" stroke-width="1.5" fill="none"/><circle r="4" fill="#fff"/>
+    </g>
+    <text x="250" y="409" id="sci-synthetic" opacity="0">Synthetic MCMC samples</text>
+  </svg>
+  <div class="sci-drag">
+    <button type="button" data-view="0">Sky</button><input id="sci-depth" aria-label="Drag from sky to plot" type="range" min="0" max="1" step=".01" value="1"><button type="button" data-view="1">Plot</button>
+  </div></div></div>
+ <article class="paper" id="cosmology-notes">
+ <span class="eyebrow">Research notes</span><h2>Computational cosmology</h2><div class="byline"><b>Summer Research Intern · Summer 2025</b>DS Kothari Centre, Miranda House, University of Delhi</div>
+ <p>Different ways of measuring the expansion rate give different answers. I explored this tension using redshifts from Type Ia supernovae.</p><p>I sampled redshifts in Monte Carlo simulations, fitted models and used Metropolis–Hastings Markov chain Monte Carlo (MCMC) for parameter estimation. I used Python to analyse and visualise the simulations.</p><p>I submitted a research report and presented my poster at Miranda House.</p>
+ <h3>Poster</h3><cite>Statistical Analysis: A Fresh Perspective on the Hubble Tension using SNe Ia Data.</cite>
+ <h3>Nearby expansion</h3><p>At low redshift, d ≈ cz/H₀. Here c = 299,792.458 km/s and z = 0.01. At H₀ = 70 km/s/Mpc the illustrative distance is 42.83 Mpc. This example uses synthetic data. The Hubble tension remains an open question.</p>
+ <h3>Follow a Markov chain</h3><p>This separate experiment starts at the centre of a synthetic Gaussian. Each step proposes a move. A rejection leaves the chain where it was.</p>
+ <div class="sci-sampler">
+    <strong>Metropolis–Hastings</strong>
+    <div>Synthetic 2D Gaussian · correlation 0.72 · seed 21</div>
+    <svg viewBox="-180 -125 360 250" role="img" aria-label="Contours of a centered bivariate Gaussian. Dots show accepted proposals, crosses show rejections.">
+      <g fill="none" stroke="#b1daee" opacity=".33">
+        <path d="M-160 0h320M0 -114v228" stroke-width=".7"/>
+        <ellipse rx="36.7216557360912" ry="14.816207341961709" transform="rotate(-45)"/><ellipse rx="73.4433114721824" ry="29.632414683923418" transform="rotate(-45)"/><ellipse rx="110.16496720827361" ry="44.44862202588513" transform="rotate(-45)"/>
+      </g>
+      <text x="161" y="-7">x</text><text x="8" y="-106">y</text>
+      <g id="sci-history"></g><circle id="sci-current" cx="0" cy="0" r="5" fill="#fff"/>
+    </svg>
+    <div class="sci-legend"><span>● Accepted</span> <span>× Rejected</span> <span>◉ Current</span></div>
+    <div id="sci-status" role="status">Step 0 · Start at (0, 0)<br>Try a proposal from a symmetric Gaussian walk.</div>
+    <button type="button" id="sci-next">Step forward →</button><button type="button" id="sci-restart">Reset</button>
+  </div></article>
+ </section>
+ <section class="shot" id="ceramics">
+ <div class="copy">
+ <div class="eyebrow">Experimental materials physics</div><h2>How does a ceramic respond to an electric field?</h2>
+ <div class="byline"><b>Undergraduate Researcher · Sep 2024 – May 2026</b>Atma Ram Sanatan Dharma College, University of Delhi</div>
+ <div class="choices" role="group" aria-label="Ceramic view"><button data-mode="0" aria-pressed="true">Synthesis</button><button data-mode="1" aria-pressed="false">Structure</button><button data-mode="2" aria-pressed="false">Properties</button></div>
+ <p id="method" aria-live="polite">I made lead-free NKLN-BT ceramics by solid-state reaction, controlling calcination and sintering.</p>
+ <div class="award"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 9a6 6 0 1 1 12 0A6 6 0 1 1 6 9M8 14 6 22l6-3 6 3-2-8"/></svg><div>Best Oral Presentation Award<small>RAFM-2026 International Conference, ARSD College, Delhi</small></div></div><button data-notes="materials-notes" class="line"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 6C9 4 6 4 2 4.5V19q6-1.5 10 1 4-2.5 10-1V4.5Q15 3 12 6v14"/></svg> Open research notes<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+ </div><div class="visual sample">
+  <div class="sample-img fallback"><img src="./pellet.webp" alt="Schematic sintered pellet"><img hidden src="./cell.webp" alt="Schematic perovskite cell"><img hidden src="./probes.webp" alt="Schematic electrical contacts"></div>
+  <div id="drag" role="slider" tabindex="0" aria-label="Rotate ceramic" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></div>
+  <small id="caption">Illustration · Drag to rotate</small></div>
+ <article id="materials-notes" class="paper">
+ <span class="eyebrow">Research notes</span><h2>Lead-free piezoelectric ceramics</h2><div class="byline"><b>Undergraduate Researcher · Sep 2024 – May 2026</b>Atma Ram Sanatan Dharma College, University of Delhi</div>
+ <p>DBT-STAR project · Supervised by Dr. Abid Hussain</p><p>I synthesised lead-free sodium potassium lithium niobate–barium titanate (NKLN-BT) ceramics by solid-state reaction. I controlled calcination and sintering to optimise the composition.</p><p>X-ray diffraction (XRD) confirmed perovskite phase formation. I examined grain morphology with field-emission scanning electron microscopy (FESEM).</p><p>I measured dielectric, ferroelectric and piezoelectric properties. The illustrations here show the cell geometry and experimental concepts. They do not specify site occupancies or reproduce measured micrographs.</p>
+ <h3>Oral presentation</h3><cite>Synthesis and Characterization of Lead-Free Piezoelectric NKLN-BT Ceramic.</cite><div class="award"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 9a6 6 0 1 1 12 0A6 6 0 1 1 6 9M8 14 6 22l6-3 6 3-2-8"/></svg><div>Best Oral Presentation Award<small>RAFM-2026 International Conference, ARSD College, Delhi</small></div></div></article>
+ </section>
+ <section class="shot" id="quantum">
+ <div class="copy">
+ <div class="eyebrow">Quantum information · Learning demo</div>
+ <h2>Can two states look identical in one measurement and different in another?</h2><p>I’m interested in quantum algorithms, simulation and error correction.</p>
+ <div class="sci-controls sci-quantum">
+    <div class="sci-state">
+      <div role="group" aria-label="State presets"><button type="button" data-ket="0" aria-pressed="false">|0⟩</button><button type="button" data-ket="1" aria-pressed="false">|1⟩</button><button type="button" data-ket="+" aria-pressed="true">|+⟩</button><button type="button" data-ket="−" aria-pressed="false">|−⟩</button></div>
+      <div role="group" aria-label="Measurement basis"><span>Basis</span><button type="button" data-basis="Z" aria-pressed="true">Z</button><button type="button" data-basis="X" aria-pressed="false">X</button></div>
+    </div>
+    <div class="sci-angles"><label for="sci-theta"><span>θ</span><input aria-label="Polar angle θ" type="range" id="sci-theta" min="0" max="180" step="1" value="90"><output for="sci-theta">90°</output></label><label for="sci-phi"><span>φ</span><input aria-label="Relative phase φ" type="range" id="sci-phi" min="0" max="360" step="1" value="0"><output for="sci-phi">0°</output></label></div>
+    <div class="sci-result" role="group" aria-label="Measurement probabilities"><div class="sci-arc">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="20" pathLength="100" stroke-dasharray="50 100" id="sci-arc-0"/></svg>
+  <output id="sci-odds-0" for="sci-theta sci-phi">P(0) <strong>50%</strong></output>
+</div><div class="sci-arc">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="20" pathLength="100" stroke-dasharray="50 100" id="sci-arc-1"/></svg>
+  <output id="sci-odds-1" for="sci-theta sci-phi">P(1) <strong>50%</strong></output>
+</div>
+      <button type="button" id="sci-sweep">▷ Phase sweep</button>
+    </div>
+    <div class="sci-explain">Phase changes the X probabilities while the Z probabilities stay the same.</div>
+  </div><button data-notes="quantum-notes" class="line"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 6C9 4 6 4 2 4.5V19q6-1.5 10 1 4-2.5 10-1V4.5Q15 3 12 6v14"/></svg> About the experiment<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+ </div>
+ <div class="visual"><div class="sci-field sci-quantum"><svg class="sci-viz" viewBox="0 0 500 500" role="img" aria-label="A pure qubit state on the Bloch sphere. The state vector follows theta and phi.">
+    <g class="sci-static">
+      <defs><radialGradient id="sci-glass" cx=".43" cy=".40" r=".65">
+        <stop stop-color="#33667a" stop-opacity=".59"/><stop offset=".74" stop-color="#0d283b" stop-opacity=".86"/><stop offset="1" stop-color="#4aa1bb"/>
+      </radialGradient></defs>
+      <circle cx="250" cy="250" r="190" fill="url(#sci-glass)" stroke="#8ee5fc"/>
+      <g fill="none" stroke="#71cade" opacity=".5">
+        <ellipse cx="250" cy="250" rx="146" ry="190"/><ellipse cx="250" cy="250" rx="88" ry="190"/><ellipse cx="250" cy="250" rx="38" ry="190"/>
+        <ellipse cx="250" cy="202" rx="180.59423689586552" ry="43.480000000000004"/><ellipse cx="250" cy="155" rx="149.82015051387447" ry="32.2"/><ellipse cx="250" cy="115" rx="92.34390884081091" ry="22.6"/><ellipse cx="250" cy="298" rx="180.59423689586552" ry="43.480000000000004"/><ellipse cx="250" cy="345" rx="149.82015051387447" ry="32.2"/><ellipse cx="250" cy="385" rx="92.34390884081091" ry="22.6"/>
+      </g>
+      <ellipse cx="250" cy="260" rx="196" ry="59" fill="none" stroke="#e8b88e" stroke-width="2"/>
+      <g stroke="#b5f7ff" fill="none"><path d="M98.66 216.62 L440.75 292.08"/><path d="M101.33 309.16 L358.82 206.70"/><path d="M250.00 439.62 L250.00 36.24"/></g>
+      <line id="sci-vector" x1="250" y1="250" x2="417.60" y2="286.97" stroke="#91f8ff" stroke-width="4"/>
+      <circle id="sci-tip" cx="417.60" cy="286.97" r="6" fill="#fff"/>
+    </g>
+    <g id="sci-xyz"><text x="464.57" y="297.33" dy=".35em">X</text><text x="368.94" y="202.67" dy=".35em">Y</text><text x="250.00" y="20.41" dy=".35em">Z</text></g>
+  </svg></div></div>
+ <article id="quantum-notes" class="paper"><span class="eyebrow">Current interests</span><h2>Quantum information</h2>
+ <p>I’m exploring applied quantum computing. This learning demonstration shows how the choice of measurement basis changes which features of a state we can see.</p><h3>Try a change of basis</h3>
+ <p>Choose |+⟩ in Z. Sweep the phase from 0° to 180° with θ at 90°. Both outcomes stay at 50%. Switch to X and repeat. The probability of + falls from 100% to 0%.</p>
+ <p>The state is cos(θ/2)|0⟩ + exp(iφ) sin(θ/2)|1⟩. The arcs show exact probabilities. In Z, P(0) = (1 + cos θ)/2. In X, P(+) = (1 + sin θ cos φ)/2.</p>
+ <h3>My background</h3><p>Quantum Computing Familiarization Programme · FQCI, IISc Bangalore</p><p>Qubit Quest 2025 · Quantum computing hackathon organised by Quantica, IIIT Delhi</p></article>
+ </section>
+ <section class="shot" id="outreach">
+ <div class="copy"><div class="eyebrow">Outreach · INPS</div>
+ <h2>The public sky</h2><p>At Lunar Carnival 2025, I helped visitors observe a total lunar eclipse.</p>
+ <a href="#about" class="pill"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 6h.5M8 6h12M4 12h.5M8 12h12M4 18h.5M8 18h12"/></svg> Academic index</a></div>
+ <div class="visual"><img src="./eclipse.webp" alt="Reconstruction of an eclipsed Moon in the telescope" class="fallback"><small>Illustrated reconstruction</small></div>
+ <article id="about" class="paper">
+ <span class="eyebrow">About me</span><h2>Academic index</h2>
+ <div class="entry"><small>2026 – Present</small><b>M.Sc. Physics</b>Indian Institute of Technology Indore</div><div class="entry"><small>2023 – 2026</small><b>B.Sc. (Hons.) Physics</b>Atma Ram Sanatan Dharma College, University of Delhi</div>
+ <h3>Research &amp; outreach</h3>
+ <a class="entry" href="#outreach"><small>2025 – 2026</small><b>The public sky <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></b>Member, Indian Network of Physics Students (INPS) under IAPS</a><a class="entry" href="#research"><small>Summer 2025</small><b>Computational cosmology <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></b>Summer Research Intern</a><a class="entry" href="#ceramics"><small>Sep 2024 – May 2026</small><b>Lead-free piezoelectric ceramics <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></b>Undergraduate Researcher</a>
+ <p>I conducted school outreach sessions and public telescope viewings.</p><p>I led public engagement for Lunar Carnival 2025 at the Prime Minister’s Museum & Library and Nehru Planetarium, demonstrating how to observe the total lunar eclipse.</p>
+ <h3>Training &amp; participation</h3>
+ <div class="entry"><b>Machine Learning · Jun – Jul 2026</b>Certificate of completion, Engineer Core Summer Internship course in association with Effervescence, IIIT Allahabad</div><div class="entry"><b>ANRF-CRT National Workshop on Advanced Semiconductor Materials & Devices Technology (ASMDT-2026)</b>NIT Rourkela</div><div class="entry"><b>Qubit Quest 2025</b>Quantum computing hackathon organised by Quantica, IIIT Delhi</div><div class="entry"><b>Python4Physics 2025</b>University of California, Berkeley · Report submitted</div><div class="entry"><b>Design Summer School 2025</b>IIIT Delhi · Bio-inspired systems, brain–computer interfaces and human–machine interaction</div><div class="entry"><b>Anveshan 2025</b>National Student Research Convention, IIT Delhi</div><div class="entry"><b>Quantum Computing Familiarization Programme</b>FQCI, IISc Bangalore</div><div class="entry"><b>SPARC Workshop on Compute-in-Memory & Neuromorphic Computing using Emerging Memory Technologies</b>IIT Roorkee</div><div class="entry"><b>Essentials of Computer Science: Basics to Quantum</b>NIT Warangal</div><div class="entry"><b>Application of Python in Astronomy</b>TIFR Astronomy Society</div><div class="entry"><b>NASA Sagan Summer Workshop</b>Exoplanet Demographics</div>
+ <p>5th Venus Science Conference (Venus-SC 2025), Physical Research Laboratory, Ahmedabad</p><p>RIISE ’25, IIIT Delhi</p>
+ <h3>Selected distinctions</h3><p>Best Oral Presentation Award · RAFM-2026 International Conference, ARSD College, Delhi</p><p>JEST · All India Rank 218</p><p>Qualified IIT JAM Physics and gained admission to IIT Indore</p><p>Qualified NEST 2023 and received an offer for the integrated BS-MS programme at NISER Bhubaneswar</p><p>Qualified CUET PG Physics, JEE Main, IAT and CUET-UG</p>
+ <h3>Methods &amp; tools</h3>
+ <p><b>Scientific computing</b> Python, NumPy, SciPy, Pandas, Matplotlib, Seaborn, Plotly, corner.py</p><p><b>Computational methods</b> Monte Carlo simulation, MCMC, Metropolis–Hastings, statistical modelling, parameter estimation</p><p><b>Experimental physics</b> Solid-state synthesis, calcination, sintering, XRD, FESEM, dielectric and ferroelectric characterisation</p><p><b>Data analysis</b> Scientific visualisation, numerical modelling, advanced Excel</p><p><b>Emerging areas</b> Quantum computing fundamentals, compute-in-memory and neuromorphic computing concepts</p>
+ <div class="actions"><a href="./Ashish-Patel-CV.pdf" download class="pill cv">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a><a href="#contact">Contact <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ </article>
+ </section>
+ <section class="shot" id="contact">
+ <div class="copy"><div class="eyebrow">Contact</div>
+ <h2>Ashish Patel</h2><p>Interested in a research collaboration?</p>
+ <div class="profiles"><a href="https://www.linkedin.com/in/ashish-patel-646521292/" target="_blank" rel="noreferrer">LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/asp123-cyber" target="_blank" rel="noreferrer">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ <div class="actions"><a href="./Ashish-Patel-CV.pdf" download class="pill cv">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a><button class="js replay"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg> Replay film</button></div></div>
+ </section></main>
+ <footer>
+ <button id="scroll"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M5 9a7 7 0 0 1 14 0v6a7 7 0 0 1-14 0zM12 7v4"/></svg><span>Scroll to explore</span></button>
+ <div id="rail"><a href="#portrait" aria-label="1 · portrait"></a><a href="#research" aria-label="2 · research"></a><a href="#ceramics" aria-label="3 · ceramics"></a><a href="#quantum" aria-label="4 · quantum"></a><a href="#outreach" aria-label="5 · outreach"></a><a href="#contact" aria-label="6 · contact"></a></div>
+ <div id="number"><b>01</b> / 06</div>
+ <button class="circle" id="prev" aria-label="Previous chapter" title="Previous chapter"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" id="next" aria-label="Next chapter" title="Next chapter"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+ <button class="circle" id="settings" aria-label="Display settings and menu" title="Display settings and menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 7h5M13 7h7M4 17h9M17 17h3M9 7a2 2 0 1 1 4 0 2 2 0 0 1-4 0M13 17a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/></svg></button>
+ </footer>
+ <div id="player" role="group" aria-label="Film controls">
+ <button class="circle" id="pause" aria-label="Pause film" title="Pause film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><span id="time">0:00</span><input type="range" aria-label="Film position" min="0" max="105" step=".1" value="0" id="seek"><span>1:45</span>
+ <button class="circle" id="reset" aria-label="Restart film" title="Restart film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button><button class="circle" id="full" aria-label="Fullscreen" title="Fullscreen"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg></button><button class="circle" id="exit" aria-label="Exit film" title="Exit film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+ </div>
+ <div hidden id="drawer"><article id="menu" class="paper"><span class="eyebrow">The Observer</span>
+ <nav><a href="#portrait">Portrait</a><a href="#research">Research</a><a href="#quantum">Quantum demo</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#ceramics">Ceramics</a><a href="#outreach">Outreach</a></nav>
+ <div class="actions"><a href="./Ashish-Patel-CV.pdf" download class="pill cv">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a><button class="play pill js"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 3.5v17l14-8.5z"/></svg>Play film</button></div>
+ <label>Graphics quality <select aria-label="Graphics quality" id="quality"><option value="0">Automatic</option><option value="0.5">Low</option><option value="1">Standard</option><option value="1.75">High</option></select></label></article></div>
+ <dialog aria-labelledby="heading"><div id="bar"><span id="heading">The Observer</span><button class="circle" id="dismiss" aria-label="Close" title="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div><div id="sheet"></div></dialog>
+ <noscript><style>.js,.sci-drag,.sci-sampler,.choices,.sci-controls,.sample small,#drag,#open-menu{display:none!important}</style></noscript>
+</body>
+</html>
