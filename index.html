@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="./aperture.svg">
   <link rel="preload" href="./fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./ashish-photo.webp" as="image">
-  <script type="module" crossorigin src="./assets/index-RS7PlbH1.js"></script>
+  <script type="module" crossorigin src="./assets/index-D_8_KY_E.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-Dw886-xL.css">
 </head>
 <body>
@@ -196,7 +196,7 @@
  <button class="circle" id="prev" aria-label="Previous chapter" title="Previous chapter"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" id="next" aria-label="Next chapter" title="Next chapter"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
  <button class="circle" id="settings" aria-label="Display settings and menu" title="Display settings and menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 7h5M13 7h7M4 17h9M17 17h3M9 7a2 2 0 1 1 4 0 2 2 0 0 1-4 0M13 17a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/></svg></button>
  </footer>
- 
+ <audio id="ambient" src="./ambient.mp3" preload="none" loop></audio>
  <div id="player" role="group" aria-label="Film controls">
  <button class="circle" id="pause" aria-label="Pause film" title="Pause film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><span id="time">0:00</span><input type="range" aria-label="Film position" min="0" max="105" step=".1" value="0" id="seek"><span>1:45</span>
  <button hidden type="button" data-music aria-label="Sound" aria-keyshortcuts="M" aria-pressed="false"></button><button class="circle" id="reset" aria-label="Restart film" title="Restart film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button><button class="circle" id="full" aria-label="Fullscreen" title="Fullscreen"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg></button><button class="circle" id="exit" aria-label="Exit film" title="Exit film"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
@@ -205,6 +205,7 @@
  <nav><a href="#portrait">Portrait</a><a href="#research">Research</a><a href="#quantum">Quantum demo</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#ceramics">Ceramics</a><a href="#outreach">Outreach</a></nav>
  <div class="actions"><a href="./Ashish-Patel-CV.pdf" download class="pill cv">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a><button class="play pill js"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M6 3.5v17l14-8.5z"/></svg>Play film</button></div>
  <button hidden type="button" data-music aria-label="Sound" aria-keyshortcuts="M" aria-pressed="false"></button>
+ <small>Erik Satie · Gymnopédie No. 1 (1888)</small>
  <label>Graphics quality <select aria-label="Graphics quality" id="quality"><option value="0">Automatic</option><option value="0.5">Low</option><option value="1">Standard</option><option value="1.75">High</option></select></label></article></div>
  <dialog aria-labelledby="heading"><div id="bar"><span id="heading">The Observer</span><button class="circle" id="dismiss" aria-label="Close" title="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div><div id="sheet"></div></dialog>
  <noscript><style>.js,.sci-drag,.sci-sampler,.choices,.sci-controls,.sample small,#drag,#open-menu{display:none!important}</style></noscript>
